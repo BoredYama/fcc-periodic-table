@@ -1,2 +1,9 @@
 #!/bin/bash
-echo "Script created"
+PSQL="psql --username=freecodecamp --dbname=periodic_table -t --no-align -c"
+
+if [[ $1 ]]
+then
+  echo "Argument provided: $1"
+else
+  echo "Please provide an element as an argument."
+fi
